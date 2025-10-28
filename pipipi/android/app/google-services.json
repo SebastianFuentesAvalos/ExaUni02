@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "201191598889",
+    "project_id": "wazaa-a5b23",
+    "storage_bucket": "wazaa-a5b23.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:201191598889:android:665cced083ca3cdfc7a538",
+        "android_client_info": {
+          "package_name": "com.example.pipipi"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAuAtWnokjQad7HQ6ngNL87cVPHadEUhLY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
